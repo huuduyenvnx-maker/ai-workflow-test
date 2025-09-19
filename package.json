@@ -1,0 +1,9 @@
+{
+  "name": "ai-workflow-test",
+  "version": "1.0.0",
+  "description": "Testing AI collaboration workflow with fallback handling for service limitations",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
